@@ -4,7 +4,7 @@ def generate_qr(data, filename="qrcode.png"):
     qr = qrcode.QRCode(
         version=1,
         box_size=10,
-        border=50
+        border=5
     )
 
     qr.add_data(data)
